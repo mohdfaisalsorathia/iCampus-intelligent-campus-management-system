@@ -1,0 +1,329 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns="https://jakarta.ee/xml/ns/jakartaee"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://jakarta.ee/xml/ns/jakartaee https://jakarta.ee/xml/ns/jakartaee/web-app_6_0.xsd"
+         version="6.0"
+         metadata-complete="true">
+
+    <!-- Login -->
+    <servlet>
+        <servlet-name>LoginServlet</servlet-name>
+        <servlet-class>com.college.servlet.LoginServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>LoginServlet</servlet-name>
+        <url-pattern>/login</url-pattern>
+    </servlet-mapping>
+
+    <!-- Logout -->
+    <servlet>
+        <servlet-name>LogoutServlet</servlet-name>
+        <servlet-class>com.college.servlet.LogoutServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>LogoutServlet</servlet-name>
+        <url-pattern>/logout</url-pattern>
+    </servlet-mapping>
+
+    <!-- Add Course -->
+    <servlet>
+        <servlet-name>AddCourseServlet</servlet-name>
+        <servlet-class>com.college.servlet.AddCourseServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>AddCourseServlet</servlet-name>
+        <url-pattern>/addCourse</url-pattern>
+    </servlet-mapping>
+
+    <!-- Add Faculty -->
+    <servlet>
+        <servlet-name>AddFacultyServlet</servlet-name>
+        <servlet-class>com.college.servlet.AddFacultyServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>AddFacultyServlet</servlet-name>
+        <url-pattern>/addFaculty</url-pattern>
+    </servlet-mapping>
+
+    <!-- Add Student -->
+    <servlet>
+        <servlet-name>AddStudentServlet</servlet-name>
+        <servlet-class>com.college.servlet.AddStudentServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>AddStudentServlet</servlet-name>
+        <url-pattern>/addStudent</url-pattern>
+    </servlet-mapping>
+
+    <!-- View Students -->
+    <servlet>
+        <servlet-name>ViewStudentsServlet</servlet-name>
+        <servlet-class>com.college.servlet.ViewStudentsServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>ViewStudentsServlet</servlet-name>
+        <url-pattern>/viewStudents</url-pattern>
+    </servlet-mapping>
+
+    <!-- View Faculty -->
+    <servlet>
+        <servlet-name>ViewFacultyServlet</servlet-name>
+        <servlet-class>com.college.servlet.ViewFacultyServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>ViewFacultyServlet</servlet-name>
+        <url-pattern>/viewFaculty</url-pattern>
+    </servlet-mapping>
+
+    <!-- View Courses -->
+    <servlet>
+        <servlet-name>ViewCoursesServlet</servlet-name>
+        <servlet-class>com.college.servlet.ViewCoursesServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>ViewCoursesServlet</servlet-name>
+        <url-pattern>/viewCourses</url-pattern>
+    </servlet-mapping>
+
+    <!-- Assign Course -->
+    <servlet>
+        <servlet-name>AssignCourseServlet</servlet-name>
+        <servlet-class>com.college.servlet.AssignCourseServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>AssignCourseServlet</servlet-name>
+        <url-pattern>/assignCourse</url-pattern>
+    </servlet-mapping>
+
+    <!-- Manage Bookings -->
+    <servlet>
+        <servlet-name>AdminBookingServlet</servlet-name>
+        <servlet-class>com.college.servlet.AdminBookingServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>AdminBookingServlet</servlet-name>
+        <url-pattern>/manageBookings</url-pattern>
+    </servlet-mapping>
+
+    <!-- Classroom Finder -->
+    <servlet>
+        <servlet-name>ClassroomFinderPageServlet</servlet-name>
+        <servlet-class>com.college.servlet.ClassroomFinderPageServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>ClassroomFinderPageServlet</servlet-name>
+        <url-pattern>/classroomFinder</url-pattern>
+    </servlet-mapping>
+
+    <!-- View Timetable -->
+    <servlet>
+        <servlet-name>ViewTimetableServlet</servlet-name>
+        <servlet-class>com.college.servlet.ViewTimetableServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>ViewTimetableServlet</servlet-name>
+        <url-pattern>/viewTimetable</url-pattern>
+    </servlet-mapping>
+
+    <!-- Faculty Courses -->
+    <servlet>
+        <servlet-name>FacultyCoursesServlet</servlet-name>
+        <servlet-class>com.college.servlet.FacultyCoursesServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>FacultyCoursesServlet</servlet-name>
+        <url-pattern>/facultyCourses</url-pattern>
+    </servlet-mapping>
+
+    <!-- Mark Attendance -->
+    <servlet>
+        <servlet-name>MarkAttendanceServlet</servlet-name>
+        <servlet-class>com.college.servlet.MarkAttendanceServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>MarkAttendanceServlet</servlet-name>
+        <url-pattern>/markAttendance</url-pattern>
+    </servlet-mapping>
+
+    <!-- View Enrolled Courses -->
+    <servlet>
+        <servlet-name>ViewEnrolledCoursesServlet</servlet-name>
+        <servlet-class>com.college.servlet.ViewEnrolledCoursesServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>ViewEnrolledCoursesServlet</servlet-name>
+        <url-pattern>/viewEnrolledCourses</url-pattern>
+    </servlet-mapping>
+
+    <!-- View Attendance -->
+    <servlet>
+        <servlet-name>StudentAttendanceServlet</servlet-name>
+        <servlet-class>com.college.servlet.StudentAttendanceServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>StudentAttendanceServlet</servlet-name>
+        <url-pattern>/viewAttendance</url-pattern>
+    </servlet-mapping>
+
+    <!-- Enroll Course -->
+    <servlet>
+        <servlet-name>EnrollCourseServlet</servlet-name>
+        <servlet-class>com.college.servlet.EnrollCourseServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>EnrollCourseServlet</servlet-name>
+        <url-pattern>/enrollCourse</url-pattern>
+    </servlet-mapping>
+
+    <!-- Create Booking -->
+    <servlet>
+        <servlet-name>CreateBookingServlet</servlet-name>
+        <servlet-class>com.college.servlet.CreateBookingServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>CreateBookingServlet</servlet-name>
+        <url-pattern>/createBooking</url-pattern>
+    </servlet-mapping>
+
+    <!-- View My Requests -->
+    <servlet>
+        <servlet-name>ViewMyRequestsServlet</servlet-name>
+        <servlet-class>com.college.servlet.ViewMyRequestsServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>ViewMyRequestsServlet</servlet-name>
+        <url-pattern>/viewMyRequests</url-pattern>
+    </servlet-mapping>
+
+    <!-- Find Classroom -->
+    <servlet>
+        <servlet-name>FindClassroomServlet</servlet-name>
+        <servlet-class>com.college.servlet.FindClassroomServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>FindClassroomServlet</servlet-name>
+        <url-pattern>/findClassroom</url-pattern>
+    </servlet-mapping>
+
+    <!-- Book Classroom -->
+    <servlet>
+        <servlet-name>BookClassroomServlet</servlet-name>
+        <servlet-class>com.college.servlet.BookClassroomServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>BookClassroomServlet</servlet-name>
+        <url-pattern>/bookClassroom</url-pattern>
+    </servlet-mapping>
+
+    <!-- Submit Attendance -->
+    <servlet>
+        <servlet-name>SubmitAttendanceServlet</servlet-name>
+        <servlet-class>com.college.servlet.SubmitAttendanceServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>SubmitAttendanceServlet</servlet-name>
+        <url-pattern>/submitAttendance</url-pattern>
+    </servlet-mapping>
+
+    <!-- Load Attendance -->
+    <servlet>
+        <servlet-name>LoadAttendanceServlet</servlet-name>
+        <servlet-class>com.college.servlet.LoadAttendanceServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>LoadAttendanceServlet</servlet-name>
+        <url-pattern>/loadAttendance</url-pattern>
+    </servlet-mapping>
+
+    <!-- Edit Attendance -->
+    <servlet>
+        <servlet-name>EditAttendanceServlet</servlet-name>
+        <servlet-class>com.college.servlet.EditAttendanceServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>EditAttendanceServlet</servlet-name>
+        <url-pattern>/editAttendance</url-pattern>
+    </servlet-mapping>
+
+    <!-- Update Attendance -->
+    <servlet>
+        <servlet-name>UpdateAttendanceServlet</servlet-name>
+        <servlet-class>com.college.servlet.UpdateAttendanceServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>UpdateAttendanceServlet</servlet-name>
+        <url-pattern>/updateAttendance</url-pattern>
+    </servlet-mapping>
+
+    <!-- Delete Student -->
+    <servlet>
+        <servlet-name>DeleteStudentServlet</servlet-name>
+        <servlet-class>com.college.servlet.DeleteStudentServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>DeleteStudentServlet</servlet-name>
+        <url-pattern>/deleteStudent</url-pattern>
+    </servlet-mapping>
+
+    <!-- Delete Faculty -->
+    <servlet>
+        <servlet-name>DeleteFacultyServlet</servlet-name>
+        <servlet-class>com.college.servlet.DeleteFacultyServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>DeleteFacultyServlet</servlet-name>
+        <url-pattern>/deleteFaculty</url-pattern>
+    </servlet-mapping>
+
+    <!-- Delete Course -->
+    <servlet>
+        <servlet-name>DeleteCourseServlet</servlet-name>
+        <servlet-class>com.college.servlet.DeleteCourseServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>DeleteCourseServlet</servlet-name>
+        <url-pattern>/deleteCourse</url-pattern>
+    </servlet-mapping>
+
+    <!-- Approve Booking -->
+    <servlet>
+        <servlet-name>ApproveBookingServlet</servlet-name>
+        <servlet-class>com.college.servlet.ApproveBookingServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>ApproveBookingServlet</servlet-name>
+        <url-pattern>/approveBooking</url-pattern>
+    </servlet-mapping>
+
+    <!-- Reject Booking -->
+    <servlet>
+        <servlet-name>RejectBookingServlet</servlet-name>
+        <servlet-class>com.college.servlet.RejectBookingServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>RejectBookingServlet</servlet-name>
+        <url-pattern>/rejectBooking</url-pattern>
+    </servlet-mapping>
+
+    <!-- Unapprove Booking -->
+    <servlet>
+        <servlet-name>UnapproveBookingServlet</servlet-name>
+        <servlet-class>com.college.servlet.UnapproveBookingServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>UnapproveBookingServlet</servlet-name>
+        <url-pattern>/unapproveBooking</url-pattern>
+    </servlet-mapping>
+
+    <!-- Faculty Bookings -->
+    <servlet>
+        <servlet-name>FacultyBookingsServlet</servlet-name>
+        <servlet-class>com.college.servlet.FacultyBookingsServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>FacultyBookingsServlet</servlet-name>
+        <url-pattern>/facultyBookings</url-pattern>
+    </servlet-mapping>
+
+</web-app>
+

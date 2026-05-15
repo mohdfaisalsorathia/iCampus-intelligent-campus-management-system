@@ -1,0 +1,55 @@
+﻿mysql.exe : Warning: 
+Using a password on 
+the command line 
+interface can be 
+insecure.
+At line:1 char:129
++ ... ; $result = & 
+"$mysqlPath" -u root --
+password="@Faisal2006" 
+icampus - ...
++                 ~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~
+    + CategoryInfo     
+         : NotSpecifi  
+  ed: (Warning: Usin   
+ g ...an be insecur    
+e.:String) [], Rem    
+oteException
+    + FullyQualifiedEr 
+   rorId : NativeComm  
+  andError
+ 
+Tables_in_icampus
+admin
+attendance
+bookingrequest
+classroom
+classroombooking
+club
+course
+department
+division
+enrolls
+faculty
+student
+teaches
+timeslot
+timetable
+users
+Table	Create Table
+Users	CREATE TABLE `users` (\n  `user_id` int(11) NOT NULL AUTO_INCREMENT,\n  `email` varchar(100) NOT NULL,\n  `password` varchar(100) NOT NULL,\n  `role` enum('ADMIN','FACULTY','STUDENT','CLUB_ADMIN') DEFAULT NULL,\n  PRIMARY KEY (`user_id`),\n  UNIQUE KEY `email` (`email`)\n) ENGINE=InnoDB AUTO_INCREMENT=17 DEFAULT CHARSET=utf8
+Table	Create Table
+Faculty	CREATE TABLE `faculty` (\n  `f_id` int(11) NOT NULL AUTO_INCREMENT,\n  `name` varchar(100) NOT NULL,\n  `dept_id` int(11) DEFAULT NULL,\n  `email` varchar(100) DEFAULT NULL,\n  PRIMARY KEY (`f_id`),\n  UNIQUE KEY `email` (`email`),\n  KEY `dept_id` (`dept_id`),\n  CONSTRAINT `faculty_ibfk_1` FOREIGN KEY (`dept_id`) REFERENCES `department` (`dept_id`) ON DELETE SET NULL,\n  CONSTRAINT `fk_faculty_user` FOREIGN KEY (`email`) REFERENCES `users` (`email`) ON DELETE CASCADE\n) ENGINE=InnoDB AUTO_INCREMENT=19 DEFAULT CHARSET=utf8
+Table	Create Table
+Student	CREATE TABLE `student` (\n  `s_id` int(11) NOT NULL AUTO_INCREMENT,\n  `name` varchar(100) NOT NULL,\n  `email` varchar(100) DEFAULT NULL,\n  `dept_id` int(11) DEFAULT NULL,\n  `division_id` int(11) DEFAULT NULL,\n  PRIMARY KEY (`s_id`),\n  UNIQUE KEY `email` (`email`),\n  UNIQUE KEY `unique_student_email` (`email`),\n  KEY `dept_id` (`dept_id`),\n  KEY `fk_student_division` (`division_id`),\n  CONSTRAINT `fk_student_division` FOREIGN KEY (`division_id`) REFERENCES `division` (`division_id`) ON DELETE SET NULL,\n  CONSTRAINT `fk_student_user` FOREIGN KEY (`email`) REFERENCES `users` (`email`) ON DELETE CASCADE,\n  CONSTRAINT `student_ibfk_1` FOREIGN KEY (`dept_id`) REFERENCES `department` (`dept_id`) ON DELETE SET NULL\n) ENGINE=InnoDB AUTO_INCREMENT=11 DEFAULT CHARSET=utf8
+Table	Create Table
+Teaches	CREATE TABLE `teaches` (\n  `f_id` int(11) NOT NULL DEFAULT '0',\n  `c_id` int(11) NOT NULL DEFAULT '0',\n  `division_id` int(11) NOT NULL DEFAULT '0',\n  PRIMARY KEY (`f_id`,`c_id`,`division_id`),\n  UNIQUE KEY `c_id` (`c_id`,`division_id`),\n  UNIQUE KEY `unique_course_division` (`c_id`,`division_id`),\n  KEY `division_id` (`division_id`),\n  CONSTRAINT `teaches_ibfk_1` FOREIGN KEY (`f_id`) REFERENCES `faculty` (`f_id`) ON DELETE CASCADE,\n  CONSTRAINT `teaches_ibfk_2` FOREIGN KEY (`c_id`) REFERENCES `course` (`c_id`) ON DELETE CASCADE,\n  CONSTRAINT `teaches_ibfk_3` FOREIGN KEY (`division_id`) REFERENCES `division` (`division_id`) ON DELETE CASCADE\n) ENGINE=InnoDB DEFAULT CHARSET=utf8
+Table	Create Table
+Attendance	CREATE TABLE `attendance` (\n  `s_id` int(11) NOT NULL DEFAULT '0',\n  `c_id` int(11) NOT NULL DEFAULT '0',\n  `attendance_date` date NOT NULL DEFAULT '0000-00-00',\n  `status` enum('Present','Absent') NOT NULL,\n  `lecture_no` int(11) NOT NULL,\n  PRIMARY KEY (`s_id`,`c_id`,`attendance_date`,`lecture_no`),\n  CONSTRAINT `attendance_ibfk_1` FOREIGN KEY (`s_id`, `c_id`) REFERENCES `enrolls` (`s_id`, `c_id`) ON DELETE CASCADE\n) ENGINE=InnoDB DEFAULT CHARSET=utf8
+Table	Create Table
+Department	CREATE TABLE `department` (\n  `dept_id` int(11) NOT NULL AUTO_INCREMENT,\n  `dept_name` varchar(100) NOT NULL,\n  PRIMARY KEY (`dept_id`)\n) ENGINE=InnoDB AUTO_INCREMENT=2 DEFAULT CHARSET=utf8
+Table	Create Table
+Division	CREATE TABLE `division` (\n  `division_id` int(11) NOT NULL AUTO_INCREMENT,\n  `division_name` varchar(10) NOT NULL,\n  `dept_id` int(11) DEFAULT NULL,\n  PRIMARY KEY (`division_id`),\n  KEY `fk_division_dept` (`dept_id`),\n  CONSTRAINT `fk_division_dept` FOREIGN KEY (`dept_id`) REFERENCES `department` (`dept_id`) ON DELETE CASCADE\n) ENGINE=InnoDB AUTO_INCREMENT=3 DEFAULT CHARSET=utf8

@@ -1,0 +1,21 @@
+﻿mysql.exe : Warning: Using a 
+password on the command line 
+interface can be insecure.
+At line:22 char:15
++ ... ; $result = & 
+"$mysqlPath" -u root 
+--password="@Faisal2006" 
+icampus - ...
++                 ~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~
+    + CategoryInfo           
+   : NotSpecified: (Warning  
+  : Using ...an be insecur   
+ e.:String) [], RemoteExc    
+eption
+    + FullyQualifiedErrorId  
+   : NativeCommandError
+ 
+Result
+ALL TABLES CLEARED (except timetable & timeslot). Default admin, department & divisions re-inserted.

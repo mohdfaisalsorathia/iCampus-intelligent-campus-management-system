@@ -1,0 +1,25 @@
+﻿mysql.exe : Warning: Using a 
+password on the command line 
+interface can be insecure.
+At line:4 char:15
++ ... ; $result = & 
+"$mysqlPath" -u root 
+--password="@Faisal2006" 
+icampus - ...
++                 ~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~
+    + CategoryInfo           
+   : NotSpecified: (Warning  
+  : Using ...an be insecur   
+ e.:String) [], RemoteExc    
+eption
+    + FullyQualifiedErrorId  
+   : NativeCommandError
+ 
+Table	Create Table
+timetable	CREATE TABLE `timetable` (\n  `timetable_id` int(11) NOT NULL AUTO_INCREMENT,\n  `classroom_id` int(11) DEFAULT NULL,\n  `course_id` int(11) DEFAULT NULL,\n  `faculty_id` int(11) DEFAULT NULL,\n  `day_of_week` enum('MON','TUE','WED','THU','FRI','SAT') DEFAULT NULL,\n  `slot_id` int(11) DEFAULT NULL,\n  PRIMARY KEY (`timetable_id`),\n  KEY `classroom_id` (`classroom_id`),\n  KEY `course_id` (`course_id`),\n  KEY `faculty_id` (`faculty_id`),\n  KEY `slot_id` (`slot_id`),\n  CONSTRAINT `timetable_ibfk_1` FOREIGN KEY (`classroom_id`) REFERENCES `classroom` (`classroom_id`),\n  CONSTRAINT `timetable_ibfk_2` FOREIGN KEY (`course_id`) REFERENCES `course` (`c_id`),\n  CONSTRAINT `timetable_ibfk_3` FOREIGN KEY (`faculty_id`) REFERENCES `faculty` (`f_id`),\n  CONSTRAINT `timetable_ibfk_4` FOREIGN KEY (`slot_id`) REFERENCES `timeslot` (`slot_id`)\n) ENGINE=InnoDB AUTO_INCREMENT=346 DEFAULT CHARSET=utf8
+classroom_id
+1
+2
+3

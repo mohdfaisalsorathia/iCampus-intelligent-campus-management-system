@@ -1,0 +1,23 @@
+﻿mysql.exe : Warning: Using a 
+password on the command line 
+interface can be insecure.
+At line:1 char:129
++ ... ; $result = & 
+"$mysqlPath" -u root 
+--password="@Faisal2006" 
+icampus - ...
++                 ~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~
+    + CategoryInfo           
+   : NotSpecified: (Warning  
+  : Using ...an be insecur   
+ e.:String) [], RemoteExc    
+eption
+    + FullyQualifiedErrorId  
+   : NativeCommandError
+ 
+Table	Create Table
+classroom	CREATE TABLE `classroom` (\n  `classroom_id` int(11) NOT NULL AUTO_INCREMENT,\n  `room_number` varchar(20) NOT NULL,\n  `capacity` int(11) DEFAULT NULL,\n  `type` enum('CLASSROOM','AUDITORIUM','LAB') DEFAULT 'CLASSROOM',\n  PRIMARY KEY (`classroom_id`),\n  UNIQUE KEY `room_number` (`room_number`)\n) ENGINE=InnoDB AUTO_INCREMENT=6 DEFAULT CHARSET=utf8
+Table	Create Table
+club	CREATE TABLE `club` (\n  `club_id` int(11) NOT NULL AUTO_INCREMENT,\n  `club_name` varchar(100) NOT NULL,\n  `admin_email` varchar(100) DEFAULT NULL,\n  PRIMARY KEY (`club_id`),\n  KEY `admin_email` (`admin_email`),\n  CONSTRAINT `club_ibfk_1` FOREIGN KEY (`admin_email`) REFERENCES `users` (`email`) ON DELETE SET NULL\n) ENGINE=InnoDB AUTO_INCREMENT=2 DEFAULT CHARSET=utf8

@@ -1,0 +1,36 @@
+﻿mysql.exe : Warning: 
+Using a password on 
+the command line 
+interface can be 
+insecure.
+At line:5 char:15
++ ... ; $result = & 
+"$mysqlPath" -u root --
+password="@Faisal2006" 
+icampus - ...
++                 ~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~
+    + CategoryInfo     
+         : NotSpecifi  
+  ed: (Warning: Usin   
+ g ...an be insecur    
+e.:String) [], Rem    
+oteException
+    + FullyQualifiedEr 
+   rorId : NativeComm  
+  andError
+ 
+Table	Create Table
+course	CREATE TABLE `course` (\n  `c_id` int(11) NOT NULL AUTO_INCREMENT,\n  `name` varchar(100) NOT NULL,\n  `dept_id` int(11) DEFAULT NULL,\n  PRIMARY KEY (`c_id`),\n  KEY `dept_id` (`dept_id`),\n  CONSTRAINT `course_ibfk_1` FOREIGN KEY (`dept_id`) REFERENCES `department` (`dept_id`) ON DELETE SET NULL\n) ENGINE=InnoDB AUTO_INCREMENT=6 DEFAULT CHARSET=utf8
+course_id
+1
+2
+3
+4
+faculty_id
+13
+14
+15
+16

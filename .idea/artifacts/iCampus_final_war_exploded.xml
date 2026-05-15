@@ -1,0 +1,16 @@
+<component name="ArtifactManager">
+  <artifact type="exploded-war" build-on-make="true" name="iCampus_final:war exploded">
+    <output-path>$PROJECT_DIR$/out/artifacts/iCampus_final_war_exploded</output-path>
+    <root id="root">
+      <element id="directory" name="WEB-INF">
+        <element id="directory" name="classes">
+          <element id="module-output" name="iCampus_final" />
+        </element>
+        <element id="directory" name="lib">
+          <element id="library" level="module" name="mysql-connector-j-9.6.0.jar" module-name="iCampus_final" />
+        </element>
+      </element>
+      <element id="javaee-facet-resources" facet="iCampus_final/web/Web" />
+    </root>
+  </artifact>
+</component>

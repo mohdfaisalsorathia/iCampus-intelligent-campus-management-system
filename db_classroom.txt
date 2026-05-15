@@ -1,0 +1,29 @@
+﻿mysql.exe : Warning: Using a 
+password on the command line 
+interface can be insecure.
+At line:8 char:15
++ ... ; $result = & 
+"$mysqlPath" -u root 
+--password="@Faisal2006" 
+icampus - ...
++                 ~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~
+    + CategoryInfo           
+   : NotSpecified: (Warning  
+  : Using ...an be insecur   
+ e.:String) [], RemoteExc    
+eption
+    + FullyQualifiedErrorId  
+   : NativeCommandError
+ 
+ERROR 1451 (23000) at line 
+1: Cannot delete or update a 
+parent row: a foreign key 
+constraint fails 
+(`icampus`.`timetable`, 
+CONSTRAINT 
+`timetable_ibfk_1` FOREIGN 
+KEY (`classroom_id`) 
+REFERENCES `classroom` 
+(`classroom_id`))

@@ -1,0 +1,26 @@
+﻿mysql.exe : Warning: Using a 
+password on the command line 
+interface can be insecure.
+At line:3 char:15
++ ... ; $result = & 
+"$mysqlPath" -u root 
+--password="@Faisal2006" 
+icampus - ...
++                 ~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~
+    + CategoryInfo           
+   : NotSpecified: (Warning  
+  : Using ...an be insecur   
+ e.:String) [], RemoteExc    
+eption
+    + FullyQualifiedErrorId  
+   : NativeCommandError
+ 
+classroom_id	room_number	capacity	type
+1	1307	60	CLASSROOM
+6	101	60	CLASSROOM
+7	102	60	CLASSROOM
+8	103	40	LAB
+9	201	80	CLASSROOM
+10	AUDI	200	AUDITORIUM

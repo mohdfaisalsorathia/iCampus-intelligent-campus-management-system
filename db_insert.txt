@@ -1,0 +1,26 @@
+﻿mysql.exe : Warning: 
+Using a password on 
+the command line 
+interface can be 
+insecure.
+At line:14 char:15
++ ... ; $result = & 
+"$mysqlPath" -u root --
+password="@Faisal2006" 
+icampus - ...
++                 ~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~
+    + CategoryInfo     
+         : NotSpecifi  
+  ed: (Warning: Usin   
+ g ...an be insecur    
+e.:String) [], Rem    
+oteException
+    + FullyQualifiedEr 
+   rorId : NativeComm  
+  andError
+ 
+Result
+Inserted 5 classrooms, 1 club admin, 1 club.

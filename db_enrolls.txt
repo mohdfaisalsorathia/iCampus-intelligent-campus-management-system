@@ -1,0 +1,26 @@
+﻿mysql.exe : Warning: 
+Using a password on 
+the command line 
+interface can be 
+insecure.
+At line:1 char:129
++ ... ; $result = & 
+"$mysqlPath" -u root --
+password="@Faisal2006" 
+icampus - ...
++                 ~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~
+    + CategoryInfo     
+         : NotSpecifi  
+  ed: (Warning: Usin   
+ g ...an be insecur    
+e.:String) [], Rem    
+oteException
+    + FullyQualifiedEr 
+   rorId : NativeComm  
+  andError
+ 
+Table	Create Table
+enrolls	CREATE TABLE `enrolls` (\n  `s_id` int(11) NOT NULL DEFAULT '0',\n  `c_id` int(11) NOT NULL DEFAULT '0',\n  `division_id` int(11) DEFAULT NULL,\n  PRIMARY KEY (`s_id`,`c_id`),\n  UNIQUE KEY `unique_student_course` (`s_id`,`c_id`),\n  KEY `c_id` (`c_id`),\n  KEY `division_id` (`division_id`),\n  CONSTRAINT `enrolls_ibfk_1` FOREIGN KEY (`s_id`) REFERENCES `student` (`s_id`) ON DELETE CASCADE,\n  CONSTRAINT `enrolls_ibfk_2` FOREIGN KEY (`c_id`) REFERENCES `course` (`c_id`) ON DELETE CASCADE,\n  CONSTRAINT `enrolls_ibfk_3` FOREIGN KEY (`division_id`) REFERENCES `division` (`division_id`) ON DELETE CASCADE\n) ENGINE=InnoDB DEFAULT CHARSET=utf8
